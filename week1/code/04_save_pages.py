@@ -19,7 +19,7 @@ with pdfplumber.open(pdf_path) as pdf:
         text = page.extract_text() or ""        # scanned pages return None
         pages.append({"page": i + 1, "text": text})   # 0-based position -> real page number
 
-with open("report_pages.json", "w", encoding="utf-8") as f:
+with open("asian_paints_report_pages.json", "w", encoding="utf-8") as f:
     json.dump(pages, f, ensure_ascii=False)
 
 print("Saved", len(pages), "pages")
