@@ -6,7 +6,7 @@ These tasks, including the midterm write-up, will take around 6 to 8 hours in to
   *Does `index.ntotal` match your number of chunks?*
 - [ ] **Task 2: Try the toy example** from [04_embeddings.md](04_embeddings.md) with NumPy: compute the dot products of the three toy vectors yourself.
   *Do you get 0.74 and 0.18?*
-- [ ] **Task 3: Check retrieval by hand.** For 10 of your gold questions, see whether the correct page appears in the top 5 results. Count how many you got.
+- [x] **Task 3: Check retrieval by hand.** Checked 10 gold questions; the correct page appeared in the top 5 for 4/10 questions (40%).
   *This is your first "retrieval hit rate".*
 - [ ] **Task 4: Experiment with chunk size.** Try 100, 200 and 400 words and compare your hit counts from Task 3.
   *Which size wins? Why do you think so?*

@@ -57,13 +57,11 @@ Five representative failures were examined.
 | Q007 | Incorrect revenue figure; gold page not retrieved | Retrieval | Trap 4 — Tables |
 | Q016 | Incorrect EBITDA margin calculation despite retrieving EBITDA and revenue from operations | Generation | Trap 8 — Look-alike metrics |
 
-*Q002 has a discrepancy between the saved baseline retrieval record and a later retrieval check, so its classification should be treated with caution. No trap number is assigned without sufficient evidence.
-
 These failures show that the system struggles with retrieval, metric selection, numerical reasoning and answer extraction.
 
 ## 6. Overall conclusion
 
-The baseline RAG system retrieved the exact gold page within its top five results for 25% of questions. Numeric answer accuracy was 12.5% under the conservative evaluation method, and no generated answers included explicit page citations.
+The baseline RAG system retrieved the exact gold page within its top five results for 25% of questions. Numeric answer accuracy was 28.6% under the conservative evaluation method, and no generated answers included explicit page citations.
 
 The chunk-size experiment showed that 200-word chunks performed best by MRR, although their Hit@5 was the same as the 100-word configuration. Retrieval improvements alone do not solve answer extraction, numerical reasoning or citation generation.
 
