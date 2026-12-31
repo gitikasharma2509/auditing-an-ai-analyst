@@ -1,0 +1,4 @@
+variant,numeric_accuracy,citation_coverage,citation_accuracy
+A_Baseline,0.125,0.0,0.0
+B_Strict,0.125,0.15,0.0
+C_Structured,0.1875,0.7,0.0

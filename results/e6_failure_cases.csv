@@ -1,0 +1,2 @@
+id,issue,gold_answer,gold_page,relevant_page,retrieved_at_top20,observation
+Q003,Retrieval failure and hallucination,B S R & Co. LLP,364,108,False,"Page 108 contains the correct auditor, but is absent from top-20 retrieval. Prompt C incorrectly answers KPMG using the standalone auditor report on page 270."
