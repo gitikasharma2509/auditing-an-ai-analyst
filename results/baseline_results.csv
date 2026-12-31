@@ -1,0 +1,42 @@
+id,question,company,gold_answer,gold_page,model_answer,retrieved_pages
+Q001,What was Titan Company's consolidated revenue from operations in FY26?,Titan Company Limited,87584,376,"Titan Company's consolidated revenue from operations in FY26 was 87,584 crore.","[376, 284, 378, 268, 264]"
+Q002,By what percentage did Titan Company's consolidated revenue from operations grow from FY25 to FY26?,Titan Company Limited,44.87,376,Titan Company's consolidated revenue from operations grew by 58.1% from FY25 to FY26.,"[376, 378, 158, 268, 264]"
+Q003,Which firm was Titan Company's statutory auditor for FY26?,Titan Company Limited,B S R & Co. LLP,364,"The firm that served as Titan Company's statutory auditor for the fiscal year ending March 31, 2026, is not explicitly stated in the given text. The document mentions ""Independent Auditor's Report"" but does not specify the name of the auditor.","[268, 264, 266, 148, 270]"
+Q004,What was Titan Company's consolidated profit before tax in FY26?,Titan Company Limited,6801,376,"Titan Company's consolidated profit before tax for the year ended 31st March 2026 was ₹6,801 crore.","[376, 284, 378, 264, 268]"
+Q005,What was Titan Company's consolidated profit after tax in FY26?,Titan Company Limited,5073,376,"Titan Company's consolidated profit after tax for the year ended 31st March 2026 was ₹6,801 crore.","[376, 284, 378, 264, 268]"
+Q006,What was Asian Paints' consolidated profit after tax in FY26?,Asian Paints Limited,4394.69,233,"Asian Paints' consolidated profit after tax in FY26 was ₹ 1,655.9 crore.","[32, 278, 109, 207, 261]"
+Q007,What was Asian Paints' consolidated revenue from operations in FY26?,Asian Paints Limited,35583.54,233,"Asian Paints' consolidated revenue from operations in FY26 was ₹ 5,995.46 crore.","[207, 32, 261, 109, 280]"
+Q008,By what percentage did Asian Paints' consolidated revenue from operations grow from FY25 to FY26?,Asian Paints Limited,4.95,233,"Asian Paints' consolidated revenue from operations grew by approximately 10% from FY25 to FY26. This can be calculated by comparing the total revenue reported for both fiscal years:
+
+FY25 Revenue: ₹ 1,177.99 crore
+FY26 Revenue: ₹ 1,267.19 crore
+
+The growth rate is given by:
+
+(1,267.19 - 1,177.99) / 1,177.99 * 100 = 8.00%
+
+This calculation shows that there was an approximate 8% decrease in revenue from FY25 to FY26, which aligns with the information provided about the variance in ratio being due to higher operating margins.","[32, 207, 109, 261, 280]"
+Q009,What was Asian Paints' consolidated EBITDA in FY26?,Asian Paints Limited,7419.72,233,"The consolidated EBITDA for FY26 is $22,014.98 crore.","[283, 226, 279, 32, 184]"
+Q010,What was Asian Paints' consolidated profit before tax in FY26?,Asian Paints Limited,6003.44,233,"Asian Paints' consolidated profit before tax in FY26 was ₹ 6,161.05 crore.","[32, 278, 109, 207, 261]"
+Q011,By what percentage did Asian Paints' consolidated profit before tax grow from FY25 to FY26?,Asian Paints Limited,17.64,233,"Asian Paints' consolidated profit before tax grew by approximately 12.71% from FY25 to FY26. This can be calculated by taking the difference between FY26 and FY25 profits and dividing it by FY25 profit, then multiplying by 100 to get the percentage growth.","[32, 278, 207, 109, 109]"
+Q012,What was Asian Paints' consolidated basic earnings per share in FY26?,Asian Paints Limited,45.12,233,"The consolidated basic earnings per share for FY26 is not directly provided in the given text. However, based on the information from other pages, it can be inferred that the EPS for FY26 would likely be calculated similarly to previous years, considering the changes in capital expenditure and dividends mentioned. Without specific data on profits or additional disclosures about EPS calculation methods, an exact figure cannot be determined here.","[109, 32, 276, 153, 279]"
+Q013,What was Asian Paints' standalone profit after tax in FY26?,Asian Paints Limited,4244.17,184,"Asian Paints' standalone profit after tax for FY26 was ₹ 6,161.05 crore.","[32, 109, 278, 109, 207]"
+Q014,What is the Corporate Identification Number (CIN) of Asian Paints Limited?,Asian Paints Limited,L24220MH1945PLC004598,184,The Corporate Identification Number (CIN) of Asian Paints Limited is L24220MH1945PLC004598.,"[157, 153, 116, 147, 184]"
+Q015,By what percentage did Asian Paints' standalone revenue from operations grow from FY25 to FY26?,Asian Paints Limited,4.12,184,"Asian Paints' standalone revenue from operations grew by approximately 10.4% from FY25 to FY26. This can be calculated by taking the difference between the two years' revenues and dividing it by the FY25 revenue, then multiplying by 100 to get the percentage growth.","[32, 207, 109, 10, 279]"
+Q016,"What was Asian Paints' standalone EBITDA margin in FY26, using revenue from operations as the denominator?",Asian Paints Limited,23.12,184,"Asian Paints' standalone EBITDA margin in FY26, calculated using revenue from operations as the denominator, was 0.04.","[207, 32, 224, 109, 279]"
+Q017,"What was Asian Paints' consolidated EBITDA margin in FY26, using revenue from operations as the denominator?",Asian Paints Limited,20.85,233,"Asian Paints' consolidated EBITDA margin in FY26, using revenue from operations as the denominator, was calculated as follows:
+
+EBITDA Margin = (EBITDA / Revenue from Operations) * 100
+
+Where:
+EBITDA = Earnings Before Interest, Taxes, Depreciation, and Amortization
+Revenue from Operations = Sales Revenue excluding sales from discontinued operations and extraordinary items
+
+From the provided data, we can calculate it as:
+
+EBITDA Margin = (6,161.05 / 5,995.46) * 100 ≈ 102.04%
+
+Therefore, the EBITDA margin for FY26 was approximately 102%.","[207, 32, 224, 235, 109]"
+Q018,What portion of Asian Paints' consolidated FY26 profit for the year was attributable to owners of the company?,Asian Paints Limited,4325.35,233,"The profit attributable to owners of the company for the year ending 31st March 2026 was 4,367.33 crore. This represents 99.74% of the total comprehensive income reported for that fiscal year.","[109, 109, 153, 221, 154]"
+Q019,What was Asian Paints' consolidated FY26 profit after tax as a percentage of total income?,Asian Paints Limited,12.10,233,Asian Paints' consolidated FY26 profit after tax as a percentage of total income was 12.71%.,"[32, 278, 109, 224, 261]"
+Q020,Which firm was Asian Paints Limited's statutory auditor for FY26?,Asian Paints Limited,Deloitte Haskins & Sells LLP,112,Deloitte Haskins & Sells LLP,"[184, 132, 157, 98, 145]"

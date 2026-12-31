@@ -1,0 +1,17 @@
+id,gold,unit,unit_matched_numbers,correct
+Q001,87584.0,₹ crore,[87584.0],True
+Q002,44.87,%,[58.1],False
+Q004,6801.0,₹ crore,[6801.0],True
+Q005,5073.0,₹ crore,[6801.0],False
+Q006,4394.69,₹ crore,[1655.9],False
+Q007,35583.54,₹ crore,[5995.46],False
+Q008,4.95,%,"[10.0, 8.0, 8.0]",False
+Q009,7419.72,₹ crore,[22014.98],False
+Q010,6003.44,₹ crore,[6161.05],False
+Q011,17.64,%,[12.71],False
+Q013,4244.17,₹ crore,[6161.05],False
+Q015,4.12,%,[10.4],False
+Q016,23.12,%,[],False
+Q017,20.85,%,"[102.04, 102.0]",False
+Q018,4325.35,₹ crore,[4367.33],False
+Q019,12.1,%,[12.71],False

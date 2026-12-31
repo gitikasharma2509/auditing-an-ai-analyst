@@ -1,0 +1,8 @@
+Metric,Score
+Hit@1,0.2
+Hit@3,0.2
+Hit@5,0.25
+MRR,0.21000000000000002
+Numeric accuracy,0.125
+Citation coverage,0.0
+Citation accuracy,0.0

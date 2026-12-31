@@ -1,0 +1,6 @@
+id,failure_type,expected,generated,diagnosis
+Q002,Calculation / answer accuracy,44.87% revenue growth,58.1%,Model produced an incorrect growth figure.
+Q003,Retrieval failure,B S R & Co. LLP,Not explicitly stated,Relevant auditor information was not retrieved.
+Q005,Metric confusion,"₹5,073 crore PAT","₹6,801 crore",Model returned PBT instead of PAT.
+Q007,Retrieval / answer extraction,"₹35,583.54 crore","₹5,995.46 crore",Gold page was not retrieved; model selected an incorrect figure.
+Q016,Ratio calculation,23.12%,0.04,Model failed to produce the requested EBITDA margin.
