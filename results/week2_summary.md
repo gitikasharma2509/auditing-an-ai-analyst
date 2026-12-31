@@ -23,11 +23,10 @@
 
 | Metric | Score |
 |---|---:|
-| Numeric accuracy | 12.5% |
+| Numeric accuracy | 28.6% |
 | Citation coverage | 0% |
 | Citation accuracy | 0% |
-
-Numeric accuracy was measured using explicit numbers with matching units and a tolerance of 0.5% for ₹ crore values and 0.01 percentage points for percentage values. This is a conservative evaluation and may not count answers that omit units.
+Numeric accuracy was evaluated on the 7 numeric questions using a relative tolerance of 0.1%. The evaluation checks whether the gold numerical value appears in the generated answer.
 
 ## 4. E1 — Chunk-size experiment
 
@@ -52,10 +51,10 @@ Five representative failures were examined.
 
 | Question | What happened | Failure type | Week 1 trap |
 |---|---|---|---|
-| Q002 | Incorrect revenue growth calculation | Generation* | N/A |
-| Q003 | Auditor information was not retrieved | Retrieval | N/A |
+| Q002 | Incorrect revenue growth calculation | Generation | N/A |
+| Q003 | Auditor information was not retrieved | Retrieval | Trap 3 — Standalone vs Consolidated |
 | Q005 | PBT was returned instead of PAT | Generation | Trap 8 — Look-alike metrics |
-| Q007 | Incorrect revenue figure; gold page not retrieved | Retrieval | N/A |
+| Q007 | Incorrect revenue figure; gold page not retrieved | Retrieval | Trap 4 — Tables |
 | Q016 | Relevant EBITDA margin information was not retrieved | Retrieval | N/A |
 
 *Q002 has a discrepancy between the saved baseline retrieval record and a later retrieval check, so its classification should be treated with caution. No trap number is assigned without sufficient evidence.
