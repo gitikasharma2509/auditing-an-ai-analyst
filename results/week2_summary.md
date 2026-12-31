@@ -1,4 +1,3 @@
-
 # Week 2 — RAG Baseline Evaluation
 
 ## 1. Baseline retrieval performance
@@ -10,7 +9,17 @@
 | Hit@5 | 0.250 |
 | MRR | 0.210 |
 
-## 2. Answer and citation evaluation
+## 2. Retrieval performance by question type
+
+| Question type | Questions | Hit@1 | Hit@3 | Hit@5 | MRR |
+|---|---:|---:|---:|---:|---:|
+| Comparison | 4 | 0.250 | 0.250 | 0.250 | 0.250 |
+| Numeric | 7 | 0.286 | 0.286 | 0.286 | 0.286 |
+| Ratio | 3 | 0.000 | 0.000 | 0.000 | 0.000 |
+| Text/Disclosure | 3 | 0.000 | 0.000 | 0.333 | 0.067 |
+| Trap | 3 | 0.333 | 0.333 | 0.333 | 0.333 |
+
+## 3. Answer and citation evaluation
 
 | Metric | Score |
 |---|---:|
@@ -18,49 +27,47 @@
 | Citation coverage | 0% |
 | Citation accuracy | 0% |
 
-Numeric accuracy was measured using explicit numbers with matching units
-and a tolerance of 0.5% for ₹ crore values and 0.01 percentage points
-for percentage values.
+Numeric accuracy was measured using explicit numbers with matching units and a tolerance of 0.5% for ₹ crore values and 0.01 percentage points for percentage values. This is a conservative evaluation and may not count answers that omit units.
 
-## 3. E1 — Chunk-size experiment
+## 4. E1 — Chunk-size experiment
 
-| Chunk size | Overlap | Hit@1 | Hit@3 | Hit@5 | MRR |
-|---:|---:|---:|---:|---:|---:|
-| 100 | 40 | — | — | 0.25 | 0.129 |
-| 200 | 40 | — | — | 0.25 | 0.210 |
-| 400 | 40 | — | — | 0.20 | 0.175 |
+The overlap was fixed at 40 words while chunk size was varied.
+
+| Chunk size | Overlap | Hit@5 | MRR |
+|---:|---:|---:|---:|
+| 100 | 40 | 0.25 | 0.129 |
+| 200 | 40 | 0.25 | 0.210 |
+| 400 | 40 | 0.20 | 0.175 |
 
 ### Observations
 
-- 400-word chunks performed worst on Hit@5.
-- 200-word chunks achieved the highest MRR, while 100 and 200 tied on Hit@5.
-- 400-word chunks did not improve retrieval over the 200-word baseline.
-- The 100-word and 200-word configurations both achieved Hit@5 of 0.25.
-- The 200-word configuration achieved MRR of 0.210, compared with 0.129 for 100 words and 0.175 for 400 words.
+- 100-word and 200-word chunks tied on Hit@5 at 0.25.
+- 200-word chunks achieved the highest MRR of 0.210.
+- 400-word chunks performed worst on Hit@5, with a score of 0.20.
+- The 200-word configuration performed best overall and remains the baseline for further experiments.
 
-The 200-word configuration performed best overall in this controlled experiment.
-The 200-word configuration remains the baseline for comparison.
+## 5. Failure analysis
 
-## 4. Failure analysis
+Five representative failures were examined.
 
-Five representative failures were identified:
+| Question | What happened | Failure type | Week 1 trap |
+|---|---|---|---|
+| Q002 | Incorrect revenue growth calculation | Generation* | N/A |
+| Q003 | Auditor information was not retrieved | Retrieval | N/A |
+| Q005 | PBT was returned instead of PAT | Generation | Trap 8 — Look-alike metrics |
+| Q007 | Incorrect revenue figure; gold page not retrieved | Retrieval | N/A |
+| Q016 | Relevant EBITDA margin information was not retrieved | Retrieval | N/A |
 
-1. Q002 — Incorrect revenue growth calculation.
-2. Q003 — Auditor information not retrieved.
-3. Q005 — PBT returned instead of PAT.
-4. Q007 — Incorrect revenue figure and gold page not retrieved.
-5. Q016 — Incorrect EBITDA margin.
+*Q002 has a discrepancy between the saved baseline retrieval record and a later retrieval check, so its classification should be treated with caution. No trap number is assigned without sufficient evidence.
 
-These examples indicate issues with retrieval, metric selection,
-answer extraction and numerical reasoning.
+These failures show that the system struggles with retrieval, metric selection, numerical reasoning and answer extraction.
 
-## 5. Overall conclusion
+## 6. Overall conclusion
 
-The baseline RAG system retrieved the exact gold page within its top
-five results for 25% of questions. Numeric answer accuracy was 12.5%,
-and no generated answers included explicit page citations.
+The baseline RAG system retrieved the exact gold page within its top five results for 25% of questions. Numeric answer accuracy was 12.5% under the conservative evaluation method, and no generated answers included explicit page citations.
 
-The chunk-size experiment showed that larger chunks improved retrieval
-coverage on this dataset. However, retrieval improvements alone do not
-solve answer extraction, numerical reasoning or citation generation.
-Further experiments should investigate these components separately.
+The chunk-size experiment showed that 200-word chunks performed best by MRR, although their Hit@5 was the same as the 100-word configuration. Retrieval improvements alone do not solve answer extraction, numerical reasoning or citation generation.
+
+## 7. Week 3 plan
+
+Week 3 will focus on improving retrieval using better query formulation and testing alternative retrieval strategies. I will also investigate answer-generation prompts that enforce metric selection, units and page citations. The improved system will be evaluated against the same 20-question gold dataset to make comparisons with the baseline.
