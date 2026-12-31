@@ -51,11 +51,11 @@ Five representative failures were examined.
 
 | Question | What happened | Failure type | Week 1 trap |
 |---|---|---|---|
-| Q002 | Incorrect revenue growth calculation | Generation | N/A |
+| Q002 | Incorrect revenue growth calculation despite retrieving both FY25 and FY26 figures | Generation | N/A |
 | Q003 | Auditor information was not retrieved | Retrieval | Trap 3 — Standalone vs Consolidated |
 | Q005 | PBT was returned instead of PAT | Generation | Trap 8 — Look-alike metrics |
 | Q007 | Incorrect revenue figure; gold page not retrieved | Retrieval | Trap 4 — Tables |
-| Q016 | Relevant EBITDA margin information was not retrieved | Retrieval | N/A |
+| Q016 | Incorrect EBITDA margin calculation despite retrieving EBITDA and revenue from operations | Generation | Trap 8 — Look-alike metrics |
 
 *Q002 has a discrepancy between the saved baseline retrieval record and a later retrieval check, so its classification should be treated with caution. No trap number is assigned without sufficient evidence.
 
