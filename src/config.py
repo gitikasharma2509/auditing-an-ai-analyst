@@ -7,7 +7,7 @@ PAGES_JSON = ROOT / "report_pages.json"
 CHUNKS_JSON = ROOT / "chunks.json"
 EMBEDDINGS_NPY = ROOT / "embeddings.npy"
 INDEX_FILE = ROOT / "index.faiss"
-QUESTIONS_CSV = ROOT / "questions.csv"
+QUESTIONS_CSV = ROOT / "data" / "questions.csv"
 RESULTS_CSV = ROOT / "results" / "baseline_results.csv"
 
 EMBED_MODEL = "BAAI/bge-small-en-v1.5"
