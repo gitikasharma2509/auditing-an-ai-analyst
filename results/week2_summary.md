@@ -23,7 +23,7 @@
 
 | Metric | Score |
 |---|---:|
-| Numeric accuracy | 28.6% |
+| Numeric accuracy | 12.5% |
 | Citation coverage | 0% |
 | Citation accuracy | 0% |
 Numeric accuracy was evaluated on the 7 numeric questions using a relative tolerance of 0.1%. The evaluation checks whether the gold numerical value appears in the generated answer.
